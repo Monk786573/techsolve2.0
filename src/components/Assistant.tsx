@@ -38,48 +38,50 @@ export default function Assistant() {
   };
 
   return (
-    <section id="assistant" className="mx-auto max-w-[1180px] px-5 pb-28 pt-24">
-      <div className="grid items-center gap-8 md:grid-cols-[.82fr_1.18fr] md:gap-10">
+    <section id="assistant" className="relative mx-auto max-w-[1400px] px-6 py-24 md:px-12 md:py-32">
+      <div className="grid items-center gap-10 md:grid-cols-[.82fr_1.18fr] md:gap-14">
         <div>
-          <div className="mb-3.5 font-display text-xs font-semibold tracking-[0.16em] text-lime">03 / TECHSOLVE INTELLIGENCE</div>
-          <h2 className="max-w-[10em] font-display text-[clamp(2rem,1.2rem+3vw,3.5rem)] font-bold leading-[1.1] tracking-[-0.02em]">
+          <div className="mb-4 text-xs font-semibold uppercase tracking-[0.22em] text-muted">03 / TechSolve Intelligence</div>
+          <h2 className="max-w-[10em] text-[clamp(2rem,1.2rem+3vw,3.6rem)] font-light leading-[1.08] tracking-[-0.02em] text-ink">
             Bring the problem.
             <br />
-            <span className="text-glow-grad">Leave with a plan.</span>
+            <span className="text-grad-silver">Leave with a plan.</span>
           </h2>
-          <p className="mt-5 max-w-[36em] text-white/65">
+          <p className="mt-6 max-w-[36em] text-muted">
             A technical problem-solving assistant built to reason through the issue, identify the likely root cause, and give you
             a practical first-pass solution — not a pile of generic suggestions.
           </p>
-          <div className="mt-6 grid gap-3">
+          <div className="mt-8 grid gap-4">
             {[
               { i: '✳', t: 'Root-cause first', d: 'Understand why the issue is happening before applying a fix.' },
               { i: '↳', t: 'Actionable steps', d: 'Clear ordered instructions, with code examples when relevant.' },
               { i: '✓', t: 'Verification included', d: 'Know how to confirm the fix worked and what to check next.' },
             ].map((p) => (
-              <div key={p.t} className="flex items-start gap-3 text-sm text-white/65">
-                <i className="not-italic text-[17px] text-lime">{p.i}</i>
+              <div key={p.t} className="flex items-start gap-3 text-sm text-muted">
+                <i className="not-italic text-[17px] text-white/80">{p.i}</i>
                 <div>
-                  <b className="block font-semibold text-white">{p.t}</b>
+                  <b className="block font-semibold text-ink">{p.t}</b>
                   {p.d}
                 </div>
               </div>
             ))}
           </div>
-          <div className="mt-4 font-mono text-[10px] tracking-[0.04em] text-white/65">AI PROVIDER: ANTHROPIC · SERVER CONNECTION PENDING</div>
+          <div className="mt-6 font-mono text-[10px] uppercase tracking-[0.14em] text-strip">
+            AI provider: Anthropic · Server connection pending
+          </div>
         </div>
 
-        <div className="overflow-hidden rounded-[22px] border border-lime/35 bg-ink-800/85 shadow-[0_30px_90px_-48px_rgba(158,240,26,.53),0_24px_70px_rgba(0,0,0,.53)] backdrop-blur-xl">
-          <div className="flex items-center justify-between gap-3 border-b border-white/10 bg-white/[0.025] px-5 py-4">
-            <div className="flex items-center gap-3 font-display text-[13px] font-bold tracking-[0.07em]">
-              <span className="grid h-[34px] w-[34px] place-items-center rounded-xl border border-lime/50 bg-lime/10 text-lg text-lime">
+        <div className="overflow-hidden rounded-3xl border border-white/10 bg-white/[0.045] shadow-[0_40px_120px_-60px_rgba(255,255,255,.2)] backdrop-blur-2xl">
+          <div className="flex items-center justify-between gap-3 border-b border-white/10 px-6 py-4">
+            <div className="flex items-center gap-3 text-[13px] font-bold tracking-[0.08em] text-ink">
+              <span className="grid h-9 w-9 place-items-center rounded-full border border-white/20 bg-white/[0.05] text-base text-white/90">
                 ⌘
               </span>
               TECHSOLVE / AI ASSISTANT
             </div>
-            <span className="whitespace-nowrap font-mono text-[10px] text-lime">
-              <span className="mr-1.5 inline-block h-[7px] w-[7px] rounded-full bg-lime align-middle shadow-[0_0_10px_#9ef01a]" />
-              PREVIEW MODE
+            <span className="whitespace-nowrap font-mono text-[10px] uppercase tracking-[0.12em] text-muted">
+              <span className="mr-1.5 inline-block h-[7px] w-[7px] rounded-full bg-white/80 align-middle" />
+              Preview mode
             </span>
           </div>
 
@@ -88,9 +90,7 @@ export default function Assistant() {
               <div
                 key={i}
                 className={`max-w-[91%] whitespace-pre-wrap rounded-2xl px-4 py-3 text-[13px] leading-[1.7] ${
-                  m.kind === 'bot'
-                    ? 'self-start rounded-tl-md border border-lime/20 bg-lime/[0.075]'
-                    : 'self-end rounded-tr-md bg-lime text-ink-950'
+                  m.kind === 'bot' ? 'self-start rounded-tl-md border border-white/10 bg-white/[0.05] text-ink' : 'self-end rounded-tr-md bg-white text-stage'
                 }`}
                 style={{ animation: 'message-in .28s ease both', overflowWrap: 'anywhere' }}
               >
@@ -107,18 +107,18 @@ export default function Assistant() {
                 onClick={() => {
                   setInput(s.prompt);
                 }}
-                className="rounded-full border border-white/10 bg-white/[0.035] px-3 py-1.5 text-[11px] text-white/65 transition-all duration-200 hover:-translate-y-0.5 hover:border-lime hover:text-lime"
+                className="rounded-full border border-white/10 bg-white/[0.04] px-3 py-1.5 text-[11px] text-muted transition-all duration-200 hover:-translate-y-0.5 hover:border-white/30 hover:text-white"
               >
                 {s.label}
               </button>
             ))}
           </div>
 
-          <div className="px-5 pb-3 text-[10px] leading-[1.5] text-white/65">
+          <div className="px-5 pb-3 text-[10px] leading-[1.5] text-strip">
             Preview only — no AI request is sent yet. Never enter passwords, API keys, or private information.
           </div>
 
-          <form onSubmit={onSubmit} className="flex gap-2 border-t border-white/10 bg-black/10 p-3.5">
+          <form onSubmit={onSubmit} className="flex gap-2 border-t border-white/10 bg-black/30 p-3.5">
             <input
               type="text"
               maxLength={1200}
@@ -127,14 +127,14 @@ export default function Assistant() {
               onChange={(e) => setInput(e.target.value)}
               placeholder="Describe your technical problem…"
               aria-label="Describe your technical problem"
-              className="min-w-0 flex-1 rounded-xl border border-white/10 bg-black/25 px-3.5 py-3 text-[13px] text-white outline-none transition-shadow focus:border-lime/65 focus:shadow-[0_0_0_3px_rgba(158,240,26,.08)]"
+              className="min-w-0 flex-1 rounded-full border border-white/10 bg-black/30 px-4 py-3 text-[13px] text-ink outline-none transition-shadow placeholder:text-strip focus:border-white/40"
             />
             <button
               type="submit"
               aria-label="Send message"
-              className="rounded-xl bg-lime px-5 font-bold text-ink-950 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_6px_24px_rgba(158,240,26,.33)]"
+              className="pill px-6 text-[13px]"
             >
-              Send <span aria-hidden="true">&nearr;</span>
+              <span>Send</span>
             </button>
           </form>
         </div>
