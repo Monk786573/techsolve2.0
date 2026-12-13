@@ -1,6 +1,6 @@
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
-import HeroVideo from '@/components/HeroVideo';
+import NeuralBackground from '@/components/NeuralBackground';
 import Categories from '@/components/Categories';
 import HowItWorks from '@/components/HowItWorks';
 import Assistant from '@/components/Assistant';
@@ -9,7 +9,7 @@ import ComingSoon from '@/components/ComingSoon';
 export default function App() {
   return (
     <div className="relative min-h-screen bg-stage">
-      <HeroVideo />
+      <NeuralBackground />
       <div className="relative z-10">
         <Header />
         <main>
