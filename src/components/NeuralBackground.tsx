@@ -163,7 +163,7 @@ export default function NeuralBackground() {
       const a = neurons[s.a].pos;
       const b = neurons[s.b].pos;
       sPos.set([a.x, a.y, a.z, b.x, b.y, b.z], i * 6);
-      sSeed.set([neurons[s.a].seed, neurons[s.b].seed], i * 6);
+      sSeed.set([neurons[s.a].seed, neurons[s.b].seed], i * 2);
     });
     synGeo.setAttribute('position', new THREE.BufferAttribute(sPos, 3));
     synGeo.setAttribute('aSeed', new THREE.BufferAttribute(sSeed, 2));
