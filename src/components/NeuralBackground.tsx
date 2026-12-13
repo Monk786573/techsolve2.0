@@ -384,5 +384,5 @@ export default function NeuralBackground() {
     };
   }, []);
 
-  return <canvas ref={canvasRef} aria-hidden="true" className="fixed inset-0 -z-10 block h-full w-full" />;
+  return <canvas ref={canvasRef} aria-hidden="true" className="fixed inset-0 block h-full w-full" />;
 }
