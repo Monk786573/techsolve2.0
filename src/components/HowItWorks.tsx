@@ -52,12 +52,12 @@ export default function HowItWorks() {
             <div className="absolute inset-0 flex flex-col gap-3 rounded-3xl border border-white/30 bg-[#0d0d0d]/95 p-7 shadow-[0_0_70px_-20px_rgba(255,255,255,.3)] [backface-visibility:hidden] [transform:rotateY(180deg)]">
               <span className="text-[13px] uppercase tracking-[0.18em] text-muted">Accepted answer</span>
               <h3 className="text-[1.3rem] font-medium leading-[1.3] text-ink">Raise the proxy timeout</h3>
-              <span className="pill-ok-ring inline-flex w-fit items-center gap-2 rounded-full border border-white bg-white px-4 py-1 text-[13px] font-semibold text-stage">
+              <span className="pill-ok-ring inline-flex w-fit items-center gap-2 rounded-full border border-white/35 bg-white/15 px-4 py-1 text-[13px] font-semibold text-white backdrop-blur-xl">
                 <svg
                   viewBox="0 0 24 24"
                   className={`h-4 w-4 ${solved ? '' : 'opacity-0'}`}
                   fill="none"
-                  stroke="#050505"
+                  stroke="#fafafa"
                   strokeWidth="3"
                   strokeLinecap="round"
                   strokeLinejoin="round"

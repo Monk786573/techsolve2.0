@@ -90,7 +90,7 @@ export default function Assistant() {
               <div
                 key={i}
                 className={`max-w-[91%] whitespace-pre-wrap rounded-2xl px-4 py-3 text-[13px] leading-[1.7] ${
-                  m.kind === 'bot' ? 'self-start rounded-tl-md border border-white/10 bg-white/[0.05] text-ink' : 'self-end rounded-tr-md bg-white text-stage'
+                  m.kind === 'bot' ? 'self-start rounded-tl-md border border-white/10 bg-white/[0.05] text-ink' : 'self-end rounded-tr-md border border-white/25 bg-white/15 text-white backdrop-blur-xl'
                 }`}
                 style={{ animation: 'message-in .28s ease both', overflowWrap: 'anywhere' }}
               >
